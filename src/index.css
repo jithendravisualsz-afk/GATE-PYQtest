@@ -1,0 +1,107 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body, #root {
+    height: 100%;
+  }
+  body {
+    font-family: 'Segoe UI', Arial, 'Helvetica Neue', sans-serif;
+    background-color: #f4f6f9;
+    color: #1f2937;
+  }
+}
+
+/* Classic TCS iON / GATE CBT palette button shapes */
+.cbt-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 0.8125rem;
+  user-select: none;
+  cursor: pointer;
+  transition: filter 100ms ease;
+}
+.cbt-btn:hover {
+  filter: brightness(0.95);
+}
+
+.cbt-not-visited {
+  background: linear-gradient(180deg, #f3f4f6 0%, #dcdfe4 100%);
+  color: #374151;
+  border: 1px solid #b8bec8;
+  border-radius: 4px;
+}
+
+.cbt-not-answered {
+  background: linear-gradient(180deg, #e76542 0%, #c93b1a 100%);
+  color: #fff;
+  border: 1px solid #a82e12;
+  clip-path: polygon(0 0, 100% 0, 100% 74%, 78% 100%, 22% 100%, 0 74%);
+  border-radius: 3px 3px 0 0;
+}
+
+.cbt-answered {
+  background: linear-gradient(180deg, #6dc14e 0%, #3d9220 100%);
+  color: #fff;
+  border: 1px solid #2e7216;
+  clip-path: polygon(22% 0, 78% 0, 100% 26%, 100% 100%, 0 100%, 0 26%);
+  border-radius: 0 0 3px 3px;
+}
+
+.cbt-marked {
+  background: linear-gradient(180deg, #8b5ea7 0%, #5c2d7c 100%);
+  color: #fff;
+  border: 1px solid #472162;
+  border-radius: 9999px;
+}
+
+.cbt-answered-marked {
+  background: linear-gradient(180deg, #8b5ea7 0%, #5c2d7c 100%);
+  color: #fff;
+  border: 1px solid #472162;
+  border-radius: 9999px;
+}
+.cbt-answered-marked::after {
+  content: '';
+  position: absolute;
+  bottom: -1px;
+  right: -1px;
+  width: 11px;
+  height: 11px;
+  background-color: #4caf50;
+  border: 1.5px solid #fff;
+  border-radius: 9999px;
+}
+
+.cbt-current-ring {
+  outline: 2px solid #1a5296;
+  outline-offset: 2px;
+}
+
+/* KaTeX overflow safety */
+.katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.35rem 0;
+  margin: 0.5rem 0 !important;
+}
+
+/* Subtle custom scrollbars */
+.cbt-scroll::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+.cbt-scroll::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+.cbt-scroll::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+.cbt-scroll::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}

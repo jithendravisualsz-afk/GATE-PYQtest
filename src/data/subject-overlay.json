@@ -1,0 +1,1851 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-25T10:41:03.749Z",
+  "note": "Canonical questionId -> subjectId overlay for the 375 originally unverified GATE CSE questions (2021-2026). Contains zero question text, options, or answer keys.",
+  "stats": {
+    "totalQuestions": 650,
+    "totalMarks": 1000,
+    "preservedVerified": 191,
+    "gaAssigned": 100,
+    "csClassified": 359,
+    "flaggedAmbiguous": 0
+  },
+  "classifications": {
+    "gate-2021-cs1-q01": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2021-cs1-q02": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2021-cs1-q03": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2021-cs1-q04": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2021-cs1-q05": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2021-cs1-q06": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2021-cs1-q07": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2021-cs1-q08": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2021-cs1-q09": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2021-cs1-q10": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2021-cs1-q11": {
+      "subjectId": "toc",
+      "source": "concept_review"
+    },
+    "gate-2021-cs1-q12": {
+      "subjectId": "algorithms",
+      "source": "concept_review"
+    },
+    "gate-2021-cs1-q13": {
+      "subjectId": "algorithms",
+      "source": "concept_review"
+    },
+    "gate-2021-cs1-q14": {
+      "subjectId": "compiler-design",
+      "source": "concept_review"
+    },
+    "gate-2021-cs1-q15": {
+      "subjectId": "compiler-design",
+      "source": "concept_review"
+    },
+    "gate-2021-cs1-q16": {
+      "subjectId": "digital-logic",
+      "source": "concept_review"
+    },
+    "gate-2021-cs1-q17": {
+      "subjectId": "eng-math",
+      "source": "concept_review"
+    },
+    "gate-2021-cs1-q18": {
+      "subjectId": "cn",
+      "source": "concept_review"
+    },
+    "gate-2021-cs1-q19": {
+      "subjectId": "algorithms",
+      "source": "concept_review"
+    },
+    "gate-2021-cs1-q20": {
+      "subjectId": "pds",
+      "source": "concept_review"
+    },
+    "gate-2021-cs1-q21": {
+      "subjectId": "os",
+      "source": "concept_review"
+    },
+    "gate-2021-cs1-q22": {
+      "subjectId": "toc",
+      "source": "concept_review"
+    },
+    "gate-2021-cs1-q23": {
+      "subjectId": "dbms",
+      "source": "concept_review"
+    },
+    "gate-2021-cs1-q24": {
+      "subjectId": "os",
+      "source": "concept_review"
+    },
+    "gate-2021-cs1-q25": {
+      "subjectId": "os",
+      "source": "concept_review"
+    },
+    "gate-2021-cs1-q26": {
+      "subjectId": "eng-math",
+      "source": "concept_review"
+    },
+    "gate-2021-cs1-q27": {
+      "subjectId": "algorithms",
+      "source": "concept_review"
+    },
+    "gate-2021-cs1-q28": {
+      "subjectId": "eng-math",
+      "source": "concept_review"
+    },
+    "gate-2021-cs1-q29": {
+      "subjectId": "eng-math",
+      "source": "concept_review"
+    },
+    "gate-2021-cs1-q30": {
+      "subjectId": "eng-math",
+      "source": "concept_review"
+    },
+    "gate-2021-cs1-q31": {
+      "subjectId": "pds",
+      "source": "concept_review"
+    },
+    "gate-2021-cs1-q32": {
+      "subjectId": "coa",
+      "source": "concept_review"
+    },
+    "gate-2021-cs1-q33": {
+      "subjectId": "dbms",
+      "source": "concept_review"
+    },
+    "gate-2021-cs1-q34": {
+      "subjectId": "digital-logic",
+      "source": "concept_review"
+    },
+    "gate-2021-cs1-q35": {
+      "subjectId": "os",
+      "source": "concept_review"
+    },
+    "gate-2021-cs1-q36": {
+      "subjectId": "compiler-design",
+      "source": "concept_review"
+    },
+    "gate-2021-cs1-q37": {
+      "subjectId": "dbms",
+      "source": "concept_review"
+    },
+    "gate-2021-cs1-q38": {
+      "subjectId": "digital-logic",
+      "source": "concept_review"
+    },
+    "gate-2021-cs1-q39": {
+      "subjectId": "cn",
+      "source": "concept_review"
+    },
+    "gate-2021-cs1-q40": {
+      "subjectId": "algorithms",
+      "source": "concept_review"
+    },
+    "gate-2021-cs1-q41": {
+      "subjectId": "compiler-design",
+      "source": "concept_review"
+    },
+    "gate-2021-cs1-q42": {
+      "subjectId": "dbms",
+      "source": "concept_review"
+    },
+    "gate-2021-cs1-q43": {
+      "subjectId": "dbms",
+      "source": "concept_review"
+    },
+    "gate-2021-cs1-q44": {
+      "subjectId": "eng-math",
+      "source": "concept_review"
+    },
+    "gate-2021-cs1-q45": {
+      "subjectId": "eng-math",
+      "source": "concept_review"
+    },
+    "gate-2021-cs1-q46": {
+      "subjectId": "algorithms",
+      "source": "concept_review"
+    },
+    "gate-2021-cs1-q47": {
+      "subjectId": "pds",
+      "source": "concept_review"
+    },
+    "gate-2021-cs1-q48": {
+      "subjectId": "toc",
+      "source": "concept_review"
+    },
+    "gate-2021-cs1-q49": {
+      "subjectId": "toc",
+      "source": "concept_review"
+    },
+    "gate-2021-cs1-q50": {
+      "subjectId": "algorithms",
+      "source": "concept_review"
+    },
+    "gate-2021-cs1-q51": {
+      "subjectId": "algorithms",
+      "source": "concept_review"
+    },
+    "gate-2021-cs1-q52": {
+      "subjectId": "digital-logic",
+      "source": "concept_review"
+    },
+    "gate-2021-cs1-q53": {
+      "subjectId": "eng-math",
+      "source": "concept_review"
+    },
+    "gate-2021-cs1-q54": {
+      "subjectId": "cn",
+      "source": "concept_review"
+    },
+    "gate-2021-cs1-q55": {
+      "subjectId": "cn",
+      "source": "concept_review"
+    },
+    "gate-2021-cs1-q56": {
+      "subjectId": "os",
+      "source": "concept_review"
+    },
+    "gate-2021-cs1-q57": {
+      "subjectId": "pds",
+      "source": "concept_review"
+    },
+    "gate-2021-cs1-q58": {
+      "subjectId": "pds",
+      "source": "concept_review"
+    },
+    "gate-2021-cs1-q59": {
+      "subjectId": "cn",
+      "source": "concept_review"
+    },
+    "gate-2021-cs1-q60": {
+      "subjectId": "compiler-design",
+      "source": "concept_review"
+    },
+    "gate-2021-cs1-q61": {
+      "subjectId": "toc",
+      "source": "concept_review"
+    },
+    "gate-2021-cs1-q62": {
+      "subjectId": "eng-math",
+      "source": "concept_review"
+    },
+    "gate-2021-cs1-q63": {
+      "subjectId": "coa",
+      "source": "concept_review"
+    },
+    "gate-2021-cs1-q64": {
+      "subjectId": "eng-math",
+      "source": "concept_review"
+    },
+    "gate-2021-cs1-q65": {
+      "subjectId": "coa",
+      "source": "concept_review"
+    },
+    "gate-2021-cs2-q01": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2021-cs2-q02": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2021-cs2-q03": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2021-cs2-q04": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2021-cs2-q05": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2021-cs2-q06": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2021-cs2-q07": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2021-cs2-q08": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2021-cs2-q09": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2021-cs2-q10": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2021-cs2-q11": {
+      "subjectId": "algorithms",
+      "source": "concept_review"
+    },
+    "gate-2021-cs2-q12": {
+      "subjectId": "pds",
+      "source": "concept_review"
+    },
+    "gate-2021-cs2-q13": {
+      "subjectId": "compiler-design",
+      "source": "concept_review"
+    },
+    "gate-2021-cs2-q14": {
+      "subjectId": "digital-logic",
+      "source": "concept_review"
+    },
+    "gate-2021-cs2-q15": {
+      "subjectId": "digital-logic",
+      "source": "concept_review"
+    },
+    "gate-2021-cs2-q16": {
+      "subjectId": "dbms",
+      "source": "concept_review"
+    },
+    "gate-2021-cs2-q17": {
+      "subjectId": "cn",
+      "source": "concept_review"
+    },
+    "gate-2021-cs2-q18": {
+      "subjectId": "algorithms",
+      "source": "concept_review"
+    },
+    "gate-2021-cs2-q19": {
+      "subjectId": "toc",
+      "source": "concept_review"
+    },
+    "gate-2021-cs2-q20": {
+      "subjectId": "pds",
+      "source": "concept_review"
+    },
+    "gate-2021-cs2-q21": {
+      "subjectId": "eng-math",
+      "source": "concept_review"
+    },
+    "gate-2021-cs2-q22": {
+      "subjectId": "toc",
+      "source": "concept_review"
+    },
+    "gate-2021-cs2-q23": {
+      "subjectId": "compiler-design",
+      "source": "concept_review"
+    },
+    "gate-2021-cs2-q24": {
+      "subjectId": "os",
+      "source": "concept_review"
+    },
+    "gate-2021-cs2-q25": {
+      "subjectId": "eng-math",
+      "source": "concept_review"
+    },
+    "gate-2021-cs2-q26": {
+      "subjectId": "pds",
+      "source": "concept_review"
+    },
+    "gate-2021-cs2-q27": {
+      "subjectId": "toc",
+      "source": "concept_review"
+    },
+    "gate-2021-cs2-q28": {
+      "subjectId": "digital-logic",
+      "source": "concept_review"
+    },
+    "gate-2021-cs2-q29": {
+      "subjectId": "coa",
+      "source": "concept_review"
+    },
+    "gate-2021-cs2-q30": {
+      "subjectId": "coa",
+      "source": "concept_review"
+    },
+    "gate-2021-cs2-q31": {
+      "subjectId": "dbms",
+      "source": "concept_review"
+    },
+    "gate-2021-cs2-q32": {
+      "subjectId": "eng-math",
+      "source": "concept_review"
+    },
+    "gate-2021-cs2-q33": {
+      "subjectId": "pds",
+      "source": "concept_review"
+    },
+    "gate-2021-cs2-q34": {
+      "subjectId": "eng-math",
+      "source": "concept_review"
+    },
+    "gate-2021-cs2-q35": {
+      "subjectId": "eng-math",
+      "source": "concept_review"
+    },
+    "gate-2021-cs2-q36": {
+      "subjectId": "algorithms",
+      "source": "concept_review"
+    },
+    "gate-2021-cs2-q37": {
+      "subjectId": "coa",
+      "source": "concept_review"
+    },
+    "gate-2021-cs2-q38": {
+      "subjectId": "digital-logic",
+      "source": "concept_review"
+    },
+    "gate-2021-cs2-q39": {
+      "subjectId": "eng-math",
+      "source": "concept_review"
+    },
+    "gate-2021-cs2-q40": {
+      "subjectId": "compiler-design",
+      "source": "concept_review"
+    },
+    "gate-2021-cs2-q41": {
+      "subjectId": "dbms",
+      "source": "concept_review"
+    },
+    "gate-2021-cs2-q42": {
+      "subjectId": "dbms",
+      "source": "concept_review"
+    },
+    "gate-2021-cs2-q43": {
+      "subjectId": "eng-math",
+      "source": "concept_review"
+    },
+    "gate-2021-cs2-q44": {
+      "subjectId": "cn",
+      "source": "concept_review"
+    },
+    "gate-2021-cs2-q45": {
+      "subjectId": "pds",
+      "source": "concept_review"
+    },
+    "gate-2021-cs2-q46": {
+      "subjectId": "toc",
+      "source": "concept_review"
+    },
+    "gate-2021-cs2-q47": {
+      "subjectId": "pds",
+      "source": "concept_review"
+    },
+    "gate-2021-cs2-q48": {
+      "subjectId": "compiler-design",
+      "source": "concept_review"
+    },
+    "gate-2021-cs2-q49": {
+      "subjectId": "algorithms",
+      "source": "concept_review"
+    },
+    "gate-2021-cs2-q50": {
+      "subjectId": "dbms",
+      "source": "concept_review"
+    },
+    "gate-2021-cs2-q51": {
+      "subjectId": "toc",
+      "source": "concept_review"
+    },
+    "gate-2021-cs2-q52": {
+      "subjectId": "os",
+      "source": "concept_review"
+    },
+    "gate-2021-cs2-q53": {
+      "subjectId": "os",
+      "source": "concept_review"
+    },
+    "gate-2021-cs2-q54": {
+      "subjectId": "coa",
+      "source": "concept_review"
+    },
+    "gate-2021-cs2-q55": {
+      "subjectId": "cn",
+      "source": "concept_review"
+    },
+    "gate-2021-cs2-q56": {
+      "subjectId": "algorithms",
+      "source": "concept_review"
+    },
+    "gate-2021-cs2-q57": {
+      "subjectId": "toc",
+      "source": "concept_review"
+    },
+    "gate-2021-cs2-q58": {
+      "subjectId": "os",
+      "source": "concept_review"
+    },
+    "gate-2021-cs2-q59": {
+      "subjectId": "pds",
+      "source": "concept_review"
+    },
+    "gate-2021-cs2-q60": {
+      "subjectId": "eng-math",
+      "source": "concept_review"
+    },
+    "gate-2021-cs2-q61": {
+      "subjectId": "compiler-design",
+      "source": "concept_review"
+    },
+    "gate-2021-cs2-q62": {
+      "subjectId": "digital-logic",
+      "source": "concept_review"
+    },
+    "gate-2021-cs2-q63": {
+      "subjectId": "coa",
+      "source": "concept_review"
+    },
+    "gate-2021-cs2-q64": {
+      "subjectId": "cn",
+      "source": "concept_review"
+    },
+    "gate-2021-cs2-q65": {
+      "subjectId": "algorithms",
+      "source": "concept_review"
+    },
+    "gate-2022-cs-q01": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2022-cs-q02": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2022-cs-q03": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2022-cs-q04": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2022-cs-q05": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2022-cs-q06": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2022-cs-q07": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2022-cs-q08": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2022-cs-q09": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2022-cs-q10": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2022-cs-q11": {
+      "subjectId": "algorithms",
+      "source": "reused_after_review"
+    },
+    "gate-2022-cs-q12": {
+      "subjectId": "toc",
+      "source": "reused_after_review"
+    },
+    "gate-2022-cs-q13": {
+      "subjectId": "compiler-design",
+      "source": "concept_review"
+    },
+    "gate-2022-cs-q14": {
+      "subjectId": "dbms",
+      "source": "reused_after_review"
+    },
+    "gate-2022-cs-q19": {
+      "subjectId": "os",
+      "source": "reused_after_review"
+    },
+    "gate-2022-cs-q22": {
+      "subjectId": "cn",
+      "source": "reused_after_review"
+    },
+    "gate-2022-cs-q23": {
+      "subjectId": "toc",
+      "source": "reused_after_review"
+    },
+    "gate-2022-cs-q25": {
+      "subjectId": "dbms",
+      "source": "reused_after_review"
+    },
+    "gate-2022-cs-q26": {
+      "subjectId": "os",
+      "source": "reused_after_review"
+    },
+    "gate-2022-cs-q27": {
+      "subjectId": "eng-math",
+      "source": "concept_review"
+    },
+    "gate-2022-cs-q29": {
+      "subjectId": "compiler-design",
+      "source": "concept_review"
+    },
+    "gate-2022-cs-q31": {
+      "subjectId": "dbms",
+      "source": "concept_review"
+    },
+    "gate-2022-cs-q34": {
+      "subjectId": "eng-math",
+      "source": "concept_review"
+    },
+    "gate-2022-cs-q35": {
+      "subjectId": "cn",
+      "source": "reused_after_review"
+    },
+    "gate-2022-cs-q36": {
+      "subjectId": "eng-math",
+      "source": "concept_review"
+    },
+    "gate-2022-cs-q38": {
+      "subjectId": "os",
+      "source": "concept_review"
+    },
+    "gate-2022-cs-q39": {
+      "subjectId": "dbms",
+      "source": "reused_after_review"
+    },
+    "gate-2022-cs-q42": {
+      "subjectId": "os",
+      "source": "reused_after_review"
+    },
+    "gate-2022-cs-q45": {
+      "subjectId": "eng-math",
+      "source": "concept_review"
+    },
+    "gate-2022-cs-q46": {
+      "subjectId": "toc",
+      "source": "reused_after_review"
+    },
+    "gate-2022-cs-q47": {
+      "subjectId": "toc",
+      "source": "concept_review"
+    },
+    "gate-2022-cs-q48": {
+      "subjectId": "toc",
+      "source": "reused_after_review"
+    },
+    "gate-2022-cs-q49": {
+      "subjectId": "algorithms",
+      "source": "reused_after_review"
+    },
+    "gate-2022-cs-q51": {
+      "subjectId": "eng-math",
+      "source": "concept_review"
+    },
+    "gate-2022-cs-q53": {
+      "subjectId": "eng-math",
+      "source": "concept_review"
+    },
+    "gate-2022-cs-q55": {
+      "subjectId": "cn",
+      "source": "reused_after_review"
+    },
+    "gate-2022-cs-q56": {
+      "subjectId": "dbms",
+      "source": "official_pdf_page_38_review"
+    },
+    "gate-2022-cs-q57": {
+      "subjectId": "cn",
+      "source": "reused_after_review"
+    },
+    "gate-2022-cs-q59": {
+      "subjectId": "cn",
+      "source": "reused_after_review"
+    },
+    "gate-2022-cs-q60": {
+      "subjectId": "cn",
+      "source": "reused_after_review"
+    },
+    "gate-2022-cs-q63": {
+      "subjectId": "os",
+      "source": "reused_after_review"
+    },
+    "gate-2022-cs-q64": {
+      "subjectId": "os",
+      "source": "reused_after_review"
+    },
+    "gate-2022-cs-q65": {
+      "subjectId": "compiler-design",
+      "source": "concept_review"
+    },
+    "gate-2023-cs-q01": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2023-cs-q02": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2023-cs-q03": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2023-cs-q04": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2023-cs-q05": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2023-cs-q06": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2023-cs-q07": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2023-cs-q08": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2023-cs-q09": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2023-cs-q10": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2023-cs-q11": {
+      "subjectId": "pds",
+      "source": "concept_review"
+    },
+    "gate-2023-cs-q14": {
+      "subjectId": "eng-math",
+      "source": "concept_review"
+    },
+    "gate-2023-cs-q15": {
+      "subjectId": "eng-math",
+      "source": "concept_review"
+    },
+    "gate-2023-cs-q16": {
+      "subjectId": "cn",
+      "source": "concept_review"
+    },
+    "gate-2023-cs-q17": {
+      "subjectId": "eng-math",
+      "source": "concept_review"
+    },
+    "gate-2023-cs-q19": {
+      "subjectId": "algorithms",
+      "source": "concept_review"
+    },
+    "gate-2023-cs-q22": {
+      "subjectId": "os",
+      "source": "reused_after_review"
+    },
+    "gate-2023-cs-q23": {
+      "subjectId": "toc",
+      "source": "concept_review"
+    },
+    "gate-2023-cs-q24": {
+      "subjectId": "cn",
+      "source": "concept_review"
+    },
+    "gate-2023-cs-q25": {
+      "subjectId": "eng-math",
+      "source": "concept_review"
+    },
+    "gate-2023-cs-q27": {
+      "subjectId": "eng-math",
+      "source": "concept_review"
+    },
+    "gate-2023-cs-q29": {
+      "subjectId": "algorithms",
+      "source": "reused_after_review"
+    },
+    "gate-2023-cs-q30": {
+      "subjectId": "eng-math",
+      "source": "concept_review"
+    },
+    "gate-2023-cs-q31": {
+      "subjectId": "eng-math",
+      "source": "concept_review"
+    },
+    "gate-2023-cs-q37": {
+      "subjectId": "os",
+      "source": "concept_review"
+    },
+    "gate-2023-cs-q38": {
+      "subjectId": "toc",
+      "source": "concept_review"
+    },
+    "gate-2023-cs-q39": {
+      "subjectId": "toc",
+      "source": "reused_after_review"
+    },
+    "gate-2023-cs-q40": {
+      "subjectId": "coa",
+      "source": "concept_review"
+    },
+    "gate-2023-cs-q50": {
+      "subjectId": "eng-math",
+      "source": "concept_review"
+    },
+    "gate-2023-cs-q52": {
+      "subjectId": "eng-math",
+      "source": "concept_review"
+    },
+    "gate-2023-cs-q54": {
+      "subjectId": "eng-math",
+      "source": "concept_review"
+    },
+    "gate-2023-cs-q56": {
+      "subjectId": "pds",
+      "source": "concept_review"
+    },
+    "gate-2023-cs-q57": {
+      "subjectId": "os",
+      "source": "reused_after_review"
+    },
+    "gate-2023-cs-q58": {
+      "subjectId": "pds",
+      "source": "concept_review"
+    },
+    "gate-2023-cs-q60": {
+      "subjectId": "dbms",
+      "source": "concept_review"
+    },
+    "gate-2023-cs-q61": {
+      "subjectId": "dbms",
+      "source": "reused_after_review"
+    },
+    "gate-2023-cs-q62": {
+      "subjectId": "toc",
+      "source": "concept_review"
+    },
+    "gate-2023-cs-q63": {
+      "subjectId": "coa",
+      "source": "concept_review"
+    },
+    "gate-2023-cs-q65": {
+      "subjectId": "cn",
+      "source": "reused_after_review"
+    },
+    "gate-2024-cs1-q01": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2024-cs1-q02": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2024-cs1-q03": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2024-cs1-q04": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2024-cs1-q05": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2024-cs1-q06": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2024-cs1-q07": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2024-cs1-q08": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2024-cs1-q09": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2024-cs1-q10": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2024-cs1-q11": {
+      "subjectId": "eng-math",
+      "source": "concept_review"
+    },
+    "gate-2024-cs1-q12": {
+      "subjectId": "eng-math",
+      "source": "concept_review"
+    },
+    "gate-2024-cs1-q15": {
+      "subjectId": "eng-math",
+      "source": "concept_review"
+    },
+    "gate-2024-cs1-q16": {
+      "subjectId": "cn",
+      "source": "reused_after_review"
+    },
+    "gate-2024-cs1-q17": {
+      "subjectId": "algorithms",
+      "source": "reused_after_review"
+    },
+    "gate-2024-cs1-q20": {
+      "subjectId": "dbms",
+      "source": "reused_after_review"
+    },
+    "gate-2024-cs1-q22": {
+      "subjectId": "dbms",
+      "source": "reused_after_review"
+    },
+    "gate-2024-cs1-q23": {
+      "subjectId": "toc",
+      "source": "reused_after_review"
+    },
+    "gate-2024-cs1-q24": {
+      "subjectId": "os",
+      "source": "reused_after_review"
+    },
+    "gate-2024-cs1-q25": {
+      "subjectId": "os",
+      "source": "reused_after_review"
+    },
+    "gate-2024-cs1-q26": {
+      "subjectId": "compiler-design",
+      "source": "reused_after_review"
+    },
+    "gate-2024-cs1-q27": {
+      "subjectId": "eng-math",
+      "source": "concept_review"
+    },
+    "gate-2024-cs1-q29": {
+      "subjectId": "cn",
+      "source": "reused_after_review"
+    },
+    "gate-2024-cs1-q31": {
+      "subjectId": "cn",
+      "source": "reused_after_review"
+    },
+    "gate-2024-cs1-q35": {
+      "subjectId": "dbms",
+      "source": "concept_review"
+    },
+    "gate-2024-cs1-q36": {
+      "subjectId": "cn",
+      "source": "reused_after_review"
+    },
+    "gate-2024-cs1-q37": {
+      "subjectId": "compiler-design",
+      "source": "concept_review"
+    },
+    "gate-2024-cs1-q38": {
+      "subjectId": "compiler-design",
+      "source": "concept_review"
+    },
+    "gate-2024-cs1-q39": {
+      "subjectId": "compiler-design",
+      "source": "concept_review"
+    },
+    "gate-2024-cs1-q40": {
+      "subjectId": "os",
+      "source": "concept_review"
+    },
+    "gate-2024-cs1-q42": {
+      "subjectId": "algorithms",
+      "source": "concept_review"
+    },
+    "gate-2024-cs1-q44": {
+      "subjectId": "dbms",
+      "source": "reused_after_review"
+    },
+    "gate-2024-cs1-q46": {
+      "subjectId": "dbms",
+      "source": "concept_review"
+    },
+    "gate-2024-cs1-q48": {
+      "subjectId": "pds",
+      "source": "concept_review"
+    },
+    "gate-2024-cs1-q50": {
+      "subjectId": "toc",
+      "source": "reused_after_review"
+    },
+    "gate-2024-cs1-q52": {
+      "subjectId": "eng-math",
+      "source": "concept_review"
+    },
+    "gate-2024-cs1-q57": {
+      "subjectId": "os",
+      "source": "reused_after_review"
+    },
+    "gate-2024-cs1-q58": {
+      "subjectId": "cn",
+      "source": "reused_after_review"
+    },
+    "gate-2024-cs1-q59": {
+      "subjectId": "toc",
+      "source": "reused_after_review"
+    },
+    "gate-2024-cs1-q61": {
+      "subjectId": "toc",
+      "source": "reused_after_review"
+    },
+    "gate-2024-cs1-q62": {
+      "subjectId": "os",
+      "source": "reused_after_review"
+    },
+    "gate-2024-cs1-q65": {
+      "subjectId": "cn",
+      "source": "reused_after_review"
+    },
+    "gate-2024-cs2-q01": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2024-cs2-q02": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2024-cs2-q03": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2024-cs2-q04": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2024-cs2-q05": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2024-cs2-q06": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2024-cs2-q07": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2024-cs2-q08": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2024-cs2-q09": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2024-cs2-q10": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2024-cs2-q14": {
+      "subjectId": "digital-logic",
+      "source": "concept_review"
+    },
+    "gate-2024-cs2-q15": {
+      "subjectId": "eng-math",
+      "source": "concept_review"
+    },
+    "gate-2024-cs2-q16": {
+      "subjectId": "eng-math",
+      "source": "concept_review"
+    },
+    "gate-2024-cs2-q19": {
+      "subjectId": "dbms",
+      "source": "reused_after_review"
+    },
+    "gate-2024-cs2-q20": {
+      "subjectId": "dbms",
+      "source": "reused_after_review"
+    },
+    "gate-2024-cs2-q21": {
+      "subjectId": "compiler-design",
+      "source": "concept_review"
+    },
+    "gate-2024-cs2-q22": {
+      "subjectId": "toc",
+      "source": "reused_after_review"
+    },
+    "gate-2024-cs2-q23": {
+      "subjectId": "cn",
+      "source": "reused_after_review"
+    },
+    "gate-2024-cs2-q24": {
+      "subjectId": "os",
+      "source": "reused_after_review"
+    },
+    "gate-2024-cs2-q25": {
+      "subjectId": "os",
+      "source": "reused_after_review"
+    },
+    "gate-2024-cs2-q26": {
+      "subjectId": "dbms",
+      "source": "reused_after_review"
+    },
+    "gate-2024-cs2-q27": {
+      "subjectId": "dbms",
+      "source": "reused_after_review"
+    },
+    "gate-2024-cs2-q28": {
+      "subjectId": "cn",
+      "source": "reused_after_review"
+    },
+    "gate-2024-cs2-q29": {
+      "subjectId": "compiler-design",
+      "source": "reused_after_review"
+    },
+    "gate-2024-cs2-q32": {
+      "subjectId": "cn",
+      "source": "reused_after_review"
+    },
+    "gate-2024-cs2-q37": {
+      "subjectId": "os",
+      "source": "reused_after_review"
+    },
+    "gate-2024-cs2-q38": {
+      "subjectId": "cn",
+      "source": "reused_after_review"
+    },
+    "gate-2024-cs2-q40": {
+      "subjectId": "compiler-design",
+      "source": "concept_review"
+    },
+    "gate-2024-cs2-q41": {
+      "subjectId": "toc",
+      "source": "reused_after_review"
+    },
+    "gate-2024-cs2-q43": {
+      "subjectId": "compiler-design",
+      "source": "reused_after_review"
+    },
+    "gate-2024-cs2-q45": {
+      "subjectId": "dbms",
+      "source": "reused_after_review"
+    },
+    "gate-2024-cs2-q46": {
+      "subjectId": "os",
+      "source": "reused_after_review"
+    },
+    "gate-2024-cs2-q51": {
+      "subjectId": "algorithms",
+      "source": "reused_after_review"
+    },
+    "gate-2024-cs2-q52": {
+      "subjectId": "toc",
+      "source": "concept_review"
+    },
+    "gate-2024-cs2-q54": {
+      "subjectId": "cn",
+      "source": "reused_after_review"
+    },
+    "gate-2024-cs2-q55": {
+      "subjectId": "cn",
+      "source": "reused_after_review"
+    },
+    "gate-2024-cs2-q56": {
+      "subjectId": "dbms",
+      "source": "reused_after_review"
+    },
+    "gate-2024-cs2-q59": {
+      "subjectId": "algorithms",
+      "source": "reused_after_review"
+    },
+    "gate-2024-cs2-q62": {
+      "subjectId": "toc",
+      "source": "concept_review"
+    },
+    "gate-2024-cs2-q63": {
+      "subjectId": "eng-math",
+      "source": "concept_review"
+    },
+    "gate-2024-cs2-q64": {
+      "subjectId": "os",
+      "source": "reused_after_review"
+    },
+    "gate-2024-cs2-q65": {
+      "subjectId": "compiler-design",
+      "source": "concept_review"
+    },
+    "gate-2025-cs1-q01": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2025-cs1-q02": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2025-cs1-q03": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2025-cs1-q04": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2025-cs1-q05": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2025-cs1-q06": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2025-cs1-q07": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2025-cs1-q08": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2025-cs1-q09": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2025-cs1-q10": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2025-cs1-q12": {
+      "subjectId": "compiler-design",
+      "source": "reused_after_review"
+    },
+    "gate-2025-cs1-q13": {
+      "subjectId": "compiler-design",
+      "source": "reused_after_review"
+    },
+    "gate-2025-cs1-q14": {
+      "subjectId": "os",
+      "source": "reused_after_review"
+    },
+    "gate-2025-cs1-q15": {
+      "subjectId": "dbms",
+      "source": "concept_review"
+    },
+    "gate-2025-cs1-q16": {
+      "subjectId": "cn",
+      "source": "reused_after_review"
+    },
+    "gate-2025-cs1-q18": {
+      "subjectId": "algorithms",
+      "source": "reused_after_review"
+    },
+    "gate-2025-cs1-q19": {
+      "subjectId": "toc",
+      "source": "reused_after_review"
+    },
+    "gate-2025-cs1-q20": {
+      "subjectId": "eng-math",
+      "source": "concept_review"
+    },
+    "gate-2025-cs1-q22": {
+      "subjectId": "cn",
+      "source": "reused_after_review"
+    },
+    "gate-2025-cs1-q28": {
+      "subjectId": "toc",
+      "source": "reused_after_review"
+    },
+    "gate-2025-cs1-q29": {
+      "subjectId": "os",
+      "source": "reused_after_review"
+    },
+    "gate-2025-cs1-q38": {
+      "subjectId": "os",
+      "source": "reused_after_review"
+    },
+    "gate-2025-cs1-q39": {
+      "subjectId": "dbms",
+      "source": "reused_after_review"
+    },
+    "gate-2025-cs1-q40": {
+      "subjectId": "cn",
+      "source": "concept_review"
+    },
+    "gate-2025-cs1-q41": {
+      "subjectId": "eng-math",
+      "source": "concept_review"
+    },
+    "gate-2025-cs1-q43": {
+      "subjectId": "algorithms",
+      "source": "reused_after_review"
+    },
+    "gate-2025-cs1-q44": {
+      "subjectId": "toc",
+      "source": "reused_after_review"
+    },
+    "gate-2025-cs1-q45": {
+      "subjectId": "toc",
+      "source": "reused_after_review"
+    },
+    "gate-2025-cs1-q46": {
+      "subjectId": "compiler-design",
+      "source": "reused_after_review"
+    },
+    "gate-2025-cs1-q47": {
+      "subjectId": "dbms",
+      "source": "reused_after_review"
+    },
+    "gate-2025-cs1-q49": {
+      "subjectId": "eng-math",
+      "source": "concept_review"
+    },
+    "gate-2025-cs1-q50": {
+      "subjectId": "toc",
+      "source": "reused_after_review"
+    },
+    "gate-2025-cs1-q51": {
+      "subjectId": "os",
+      "source": "reused_after_review"
+    },
+    "gate-2025-cs1-q52": {
+      "subjectId": "compiler-design",
+      "source": "reused_after_review"
+    },
+    "gate-2025-cs1-q54": {
+      "subjectId": "os",
+      "source": "reused_after_review"
+    },
+    "gate-2025-cs1-q55": {
+      "subjectId": "dbms",
+      "source": "reused_after_review"
+    },
+    "gate-2025-cs1-q57": {
+      "subjectId": "cn",
+      "source": "reused_after_review"
+    },
+    "gate-2025-cs1-q58": {
+      "subjectId": "eng-math",
+      "source": "concept_review"
+    },
+    "gate-2025-cs1-q59": {
+      "subjectId": "toc",
+      "source": "reused_after_review"
+    },
+    "gate-2025-cs1-q63": {
+      "subjectId": "pds",
+      "source": "concept_review"
+    },
+    "gate-2025-cs1-q64": {
+      "subjectId": "algorithms",
+      "source": "reused_after_review"
+    },
+    "gate-2025-cs2-q01": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2025-cs2-q02": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2025-cs2-q03": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2025-cs2-q04": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2025-cs2-q05": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2025-cs2-q06": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2025-cs2-q07": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2025-cs2-q08": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2025-cs2-q09": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2025-cs2-q10": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2025-cs2-q11": {
+      "subjectId": "eng-math",
+      "source": "concept_review"
+    },
+    "gate-2025-cs2-q12": {
+      "subjectId": "eng-math",
+      "source": "concept_review"
+    },
+    "gate-2025-cs2-q14": {
+      "subjectId": "eng-math",
+      "source": "concept_review"
+    },
+    "gate-2025-cs2-q16": {
+      "subjectId": "cn",
+      "source": "reused_after_review"
+    },
+    "gate-2025-cs2-q17": {
+      "subjectId": "cn",
+      "source": "reused_after_review"
+    },
+    "gate-2025-cs2-q18": {
+      "subjectId": "cn",
+      "source": "reused_after_review"
+    },
+    "gate-2025-cs2-q21": {
+      "subjectId": "compiler-design",
+      "source": "reused_after_review"
+    },
+    "gate-2025-cs2-q22": {
+      "subjectId": "compiler-design",
+      "source": "reused_after_review"
+    },
+    "gate-2025-cs2-q23": {
+      "subjectId": "cn",
+      "source": "reused_after_review"
+    },
+    "gate-2025-cs2-q24": {
+      "subjectId": "toc",
+      "source": "reused_after_review"
+    },
+    "gate-2025-cs2-q25": {
+      "subjectId": "toc",
+      "source": "reused_after_review"
+    },
+    "gate-2025-cs2-q26": {
+      "subjectId": "os",
+      "source": "reused_after_review"
+    },
+    "gate-2025-cs2-q27": {
+      "subjectId": "dbms",
+      "source": "reused_after_review"
+    },
+    "gate-2025-cs2-q29": {
+      "subjectId": "algorithms",
+      "source": "reused_after_review"
+    },
+    "gate-2025-cs2-q30": {
+      "subjectId": "toc",
+      "source": "concept_review"
+    },
+    "gate-2025-cs2-q33": {
+      "subjectId": "pds",
+      "source": "concept_review"
+    },
+    "gate-2025-cs2-q36": {
+      "subjectId": "cn",
+      "source": "reused_after_review"
+    },
+    "gate-2025-cs2-q37": {
+      "subjectId": "algorithms",
+      "source": "reused_after_review"
+    },
+    "gate-2025-cs2-q40": {
+      "subjectId": "compiler-design",
+      "source": "concept_review"
+    },
+    "gate-2025-cs2-q42": {
+      "subjectId": "eng-math",
+      "source": "concept_review"
+    },
+    "gate-2025-cs2-q44": {
+      "subjectId": "eng-math",
+      "source": "concept_review"
+    },
+    "gate-2025-cs2-q46": {
+      "subjectId": "dbms",
+      "source": "reused_after_review"
+    },
+    "gate-2025-cs2-q47": {
+      "subjectId": "os",
+      "source": "reused_after_review"
+    },
+    "gate-2025-cs2-q48": {
+      "subjectId": "os",
+      "source": "reused_after_review"
+    },
+    "gate-2025-cs2-q51": {
+      "subjectId": "compiler-design",
+      "source": "concept_review"
+    },
+    "gate-2025-cs2-q52": {
+      "subjectId": "toc",
+      "source": "concept_review"
+    },
+    "gate-2025-cs2-q53": {
+      "subjectId": "dbms",
+      "source": "reused_after_review"
+    },
+    "gate-2025-cs2-q54": {
+      "subjectId": "dbms",
+      "source": "reused_after_review"
+    },
+    "gate-2025-cs2-q58": {
+      "subjectId": "os",
+      "source": "reused_after_review"
+    },
+    "gate-2025-cs2-q59": {
+      "subjectId": "algorithms",
+      "source": "reused_after_review"
+    },
+    "gate-2025-cs2-q60": {
+      "subjectId": "toc",
+      "source": "concept_review"
+    },
+    "gate-2026-cs1-q01": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2026-cs1-q02": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2026-cs1-q03": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2026-cs1-q04": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2026-cs1-q05": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2026-cs1-q06": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2026-cs1-q07": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2026-cs1-q08": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2026-cs1-q09": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2026-cs1-q10": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2026-cs1-q14": {
+      "subjectId": "coa",
+      "source": "concept_review"
+    },
+    "gate-2026-cs1-q17": {
+      "subjectId": "algorithms",
+      "source": "concept_review"
+    },
+    "gate-2026-cs1-q18": {
+      "subjectId": "cn",
+      "source": "reused_after_review"
+    },
+    "gate-2026-cs1-q19": {
+      "subjectId": "cn",
+      "source": "reused_after_review"
+    },
+    "gate-2026-cs1-q25": {
+      "subjectId": "toc",
+      "source": "reused_after_review"
+    },
+    "gate-2026-cs1-q26": {
+      "subjectId": "toc",
+      "source": "reused_after_review"
+    },
+    "gate-2026-cs1-q27": {
+      "subjectId": "pds",
+      "source": "concept_review"
+    },
+    "gate-2026-cs1-q28": {
+      "subjectId": "compiler-design",
+      "source": "concept_review"
+    },
+    "gate-2026-cs1-q29": {
+      "subjectId": "os",
+      "source": "reused_after_review"
+    },
+    "gate-2026-cs1-q30": {
+      "subjectId": "dbms",
+      "source": "reused_after_review"
+    },
+    "gate-2026-cs1-q31": {
+      "subjectId": "dbms",
+      "source": "reused_after_review"
+    },
+    "gate-2026-cs1-q32": {
+      "subjectId": "eng-math",
+      "source": "concept_review"
+    },
+    "gate-2026-cs1-q35": {
+      "subjectId": "os",
+      "source": "reused_after_review"
+    },
+    "gate-2026-cs1-q37": {
+      "subjectId": "digital-logic",
+      "source": "concept_review"
+    },
+    "gate-2026-cs1-q41": {
+      "subjectId": "algorithms",
+      "source": "reused_after_review"
+    },
+    "gate-2026-cs1-q42": {
+      "subjectId": "compiler-design",
+      "source": "reused_after_review"
+    },
+    "gate-2026-cs1-q43": {
+      "subjectId": "dbms",
+      "source": "concept_review"
+    },
+    "gate-2026-cs1-q44": {
+      "subjectId": "cn",
+      "source": "reused_after_review"
+    },
+    "gate-2026-cs1-q45": {
+      "subjectId": "cn",
+      "source": "reused_after_review"
+    },
+    "gate-2026-cs1-q46": {
+      "subjectId": "eng-math",
+      "source": "concept_review"
+    },
+    "gate-2026-cs1-q49": {
+      "subjectId": "algorithms",
+      "source": "reused_after_review"
+    },
+    "gate-2026-cs1-q50": {
+      "subjectId": "algorithms",
+      "source": "concept_review"
+    },
+    "gate-2026-cs1-q51": {
+      "subjectId": "toc",
+      "source": "concept_review"
+    },
+    "gate-2026-cs1-q52": {
+      "subjectId": "toc",
+      "source": "concept_review"
+    },
+    "gate-2026-cs1-q53": {
+      "subjectId": "compiler-design",
+      "source": "concept_review"
+    },
+    "gate-2026-cs1-q54": {
+      "subjectId": "coa",
+      "source": "concept_review"
+    },
+    "gate-2026-cs1-q56": {
+      "subjectId": "cn",
+      "source": "reused_after_review"
+    },
+    "gate-2026-cs1-q58": {
+      "subjectId": "eng-math",
+      "source": "concept_review"
+    },
+    "gate-2026-cs1-q63": {
+      "subjectId": "os",
+      "source": "reused_after_review"
+    },
+    "gate-2026-cs1-q64": {
+      "subjectId": "os",
+      "source": "reused_after_review"
+    },
+    "gate-2026-cs1-q65": {
+      "subjectId": "dbms",
+      "source": "reused_after_review"
+    },
+    "gate-2026-cs2-q01": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2026-cs2-q02": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2026-cs2-q03": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2026-cs2-q04": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2026-cs2-q05": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2026-cs2-q06": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2026-cs2-q07": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2026-cs2-q08": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2026-cs2-q09": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2026-cs2-q10": {
+      "subjectId": "aptitude",
+      "source": "official_section_metadata"
+    },
+    "gate-2026-cs2-q13": {
+      "subjectId": "toc",
+      "source": "reused_after_review"
+    },
+    "gate-2026-cs2-q15": {
+      "subjectId": "dbms",
+      "source": "concept_review"
+    },
+    "gate-2026-cs2-q17": {
+      "subjectId": "compiler-design",
+      "source": "reused_after_review"
+    },
+    "gate-2026-cs2-q19": {
+      "subjectId": "pds",
+      "source": "concept_review"
+    },
+    "gate-2026-cs2-q20": {
+      "subjectId": "dbms",
+      "source": "reused_after_review"
+    },
+    "gate-2026-cs2-q21": {
+      "subjectId": "cn",
+      "source": "reused_after_review"
+    },
+    "gate-2026-cs2-q22": {
+      "subjectId": "cn",
+      "source": "reused_after_review"
+    },
+    "gate-2026-cs2-q23": {
+      "subjectId": "os",
+      "source": "reused_after_review"
+    },
+    "gate-2026-cs2-q24": {
+      "subjectId": "algorithms",
+      "source": "reused_after_review"
+    },
+    "gate-2026-cs2-q25": {
+      "subjectId": "algorithms",
+      "source": "reused_after_review"
+    },
+    "gate-2026-cs2-q27": {
+      "subjectId": "eng-math",
+      "source": "concept_review"
+    },
+    "gate-2026-cs2-q29": {
+      "subjectId": "toc",
+      "source": "concept_review"
+    },
+    "gate-2026-cs2-q32": {
+      "subjectId": "algorithms",
+      "source": "reused_after_review"
+    },
+    "gate-2026-cs2-q33": {
+      "subjectId": "cn",
+      "source": "reused_after_review"
+    },
+    "gate-2026-cs2-q35": {
+      "subjectId": "compiler-design",
+      "source": "concept_review"
+    },
+    "gate-2026-cs2-q37": {
+      "subjectId": "algorithms",
+      "source": "reused_after_review"
+    },
+    "gate-2026-cs2-q38": {
+      "subjectId": "algorithms",
+      "source": "reused_after_review"
+    },
+    "gate-2026-cs2-q39": {
+      "subjectId": "algorithms",
+      "source": "concept_review"
+    },
+    "gate-2026-cs2-q41": {
+      "subjectId": "compiler-design",
+      "source": "concept_review"
+    },
+    "gate-2026-cs2-q42": {
+      "subjectId": "dbms",
+      "source": "reused_after_review"
+    },
+    "gate-2026-cs2-q43": {
+      "subjectId": "cn",
+      "source": "reused_after_review"
+    },
+    "gate-2026-cs2-q45": {
+      "subjectId": "compiler-design",
+      "source": "reused_after_review"
+    },
+    "gate-2026-cs2-q46": {
+      "subjectId": "dbms",
+      "source": "reused_after_review"
+    },
+    "gate-2026-cs2-q47": {
+      "subjectId": "toc",
+      "source": "reused_after_review"
+    },
+    "gate-2026-cs2-q48": {
+      "subjectId": "toc",
+      "source": "concept_review"
+    },
+    "gate-2026-cs2-q51": {
+      "subjectId": "os",
+      "source": "reused_after_review"
+    },
+    "gate-2026-cs2-q54": {
+      "subjectId": "os",
+      "source": "reused_after_review"
+    },
+    "gate-2026-cs2-q55": {
+      "subjectId": "os",
+      "source": "reused_after_review"
+    },
+    "gate-2026-cs2-q58": {
+      "subjectId": "cn",
+      "source": "reused_after_review"
+    },
+    "gate-2026-cs2-q65": {
+      "subjectId": "cn",
+      "source": "reused_after_review"
+    }
+  }
+}
